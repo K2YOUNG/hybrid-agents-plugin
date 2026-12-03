@@ -22,6 +22,10 @@ Follow https://github.com/K2YOUNG/hybrid-agents-plugin/blob/main/GUIDE.md to ins
 
 Then run `/hybrid-agents:hybrid-agent-orchestrator` (or just describe the task).
 
+**All my plugins in one install:** `claude plugin marketplace add K2YOUNG/k2young-skills` and then `claude plugin install all@k2young`. One update keeps them all current ([K2YOUNG/k2young-skills](https://github.com/K2YOUNG/k2young-skills)).
+
+제 플러그인 전체를 한 번에 설치하려면 [K2YOUNG/k2young-skills](https://github.com/K2YOUNG/k2young-skills)를 보세요.
+
 ## First run: pick the main agent and the roles
 
 The first time the skill runs it asks you:
