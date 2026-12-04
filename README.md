@@ -1,3 +1,21 @@
+> **This plugin has moved.** It now lives in [K2YOUNG/k2young-skills](https://github.com/K2YOUNG/k2young-skills/tree/main/plugins/hybrid-agents), together with my other plugins. This repo is archived and gets no more updates.
+>
+> ```
+> claude plugin marketplace add K2YOUNG/k2young-skills
+> claude plugin install hybrid-agents@k2young      # or all@k2young for every plugin
+> ```
+>
+> Installed from here before? Remove the old copy first so the skill isn't loaded twice: `claude plugin uninstall hybrid-agents@hybrid-agents` and `claude plugin marketplace remove hybrid-agents`.
+
+> **이 플러그인은 이사했습니다.** 이제 [K2YOUNG/k2young-skills](https://github.com/K2YOUNG/k2young-skills/tree/main/plugins/hybrid-agents)에 다른 플러그인들과 함께 있습니다. 이 저장소는 보관(archive)되었고 더 이상 업데이트되지 않습니다.
+>
+> ```
+> claude plugin marketplace add K2YOUNG/k2young-skills
+> claude plugin install hybrid-agents@k2young      # 전부 설치하려면 all@k2young
+> ```
+>
+> 여기서 설치한 적이 있다면 먼저 예전 것을 지우세요(스킬이 두 번 로드되지 않도록): `claude plugin uninstall hybrid-agents@hybrid-agents`, `claude plugin marketplace remove hybrid-agents`.
+
 # hybrid-agents
 
 A Claude Code plugin with one skill, **Hybrid Agent Orchestrator**. The agent that invokes it acts as

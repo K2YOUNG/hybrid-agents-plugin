@@ -1,3 +1,12 @@
+> **This plugin has moved.** It now lives in [K2YOUNG/k2young-skills](https://github.com/K2YOUNG/k2young-skills/tree/main/plugins/hybrid-agents), together with my other plugins. This repo is archived and gets no more updates.
+>
+> ```
+> claude plugin marketplace add K2YOUNG/k2young-skills
+> claude plugin install hybrid-agents@k2young      # or all@k2young for every plugin
+> ```
+>
+> Installed from here before? Remove the old copy first so the skill isn't loaded twice: `claude plugin uninstall hybrid-agents@hybrid-agents` and `claude plugin marketplace remove hybrid-agents`.
+
 # Getting started with hybrid-agents
 
 This plugin has one skill, `hybrid-agent-orchestrator`. When you call it in Claude Code, a main agent splits the work. It hands coding, writing, figures and repetitive jobs to the agents you chose for them (Claude, Codex, agy, Copilot), then checks the results itself.

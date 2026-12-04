@@ -1,3 +1,12 @@
+> **이 플러그인은 이사했습니다.** 이제 [K2YOUNG/k2young-skills](https://github.com/K2YOUNG/k2young-skills/tree/main/plugins/hybrid-agents)에 다른 플러그인들과 함께 있습니다. 이 저장소는 보관(archive)되었고 더 이상 업데이트되지 않습니다.
+>
+> ```
+> claude plugin marketplace add K2YOUNG/k2young-skills
+> claude plugin install hybrid-agents@k2young      # 전부 설치하려면 all@k2young
+> ```
+>
+> 여기서 설치한 적이 있다면 먼저 예전 것을 지우세요(스킬이 두 번 로드되지 않도록): `claude plugin uninstall hybrid-agents@hybrid-agents`, `claude plugin marketplace remove hybrid-agents`.
+
 # hybrid-agents 처음 쓰는 사람을 위한 안내
 
 이 플러그인에는 `hybrid-agent-orchestrator` 스킬 하나가 들어 있습니다. Claude Code에서 이 스킬을 부르면 메인 에이전트가 일을 나눕니다. 코딩, 글쓰기, 그림, 반복 작업을 미리 정해 둔 에이전트(Claude, Codex, agy, Copilot)에게 맡기고 결과는 메인 에이전트가 직접 확인합니다.
